@@ -112,7 +112,7 @@ key: API_KEY_RAJAONGKIR
 9. JIKA ONGKIR TIDAK MUNCUL
 ---------------------------
 Periksa:
-- API Key sudah benar.
+- API Key sudah benar.  
 - ID lokasi asal toko sudah benar.
 - Lokasi tujuan dipilih dari hasil pencarian API, bukan diketik bebas.
 - Berat produk lebih dari 0 gram.
