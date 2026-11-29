@@ -8,9 +8,10 @@
     if (!$koneksi) {
         die("Koneksi database gagal: " . mysqli_connect_error());
     }
-    define('MIDTRANS_SERVER_KEY', 'SB-Mid-server-J~wsiZg5FNny.EdRo9s5jDnP');
-    define('MIDTRANS_CLIENT_KEY', 'Mid-client-tPgKf-tXP3UIH26g');
-    define('RAJAONGKIR_API_KEY', 'faamGzbAff4985c680162437eepvsAUh');
+    define('MIDTRANS_SERVER_KEY', 'ISI_SERVER_KEY_MIDTRANS');
+    define('MIDTRANS_CLIENT_KEY', 'ISI_CLIENT_KEY_MIDTRANS');
+    define('RAJAONGKIR_API_KEY', 'ISI_API_KEY_RAJAONGKIR');
+    // kalau bingung origin id di isi ini saja
     define('RAJAONGKIR_ORIGIN_ID', '70284');
     define("BASE_URL", "http://localhost/API");
     require_once __DIR__ . "/../vendor/autoload.php";
