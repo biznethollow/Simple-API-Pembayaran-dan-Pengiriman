@@ -53,10 +53,10 @@ Folder vendor akan dibuat otomatis.
 Buka config/koneksi.php.
 
 Ganti:
-ISI_SERVER_KEY_MIDTRANS
-ISI_CLIENT_KEY_MIDTRANS
-ISI_API_KEY_RAJAONGKIR
-ISI_ID_LOKASI_TOKO
+- ISI_SERVER_KEY_MIDTRANS
+- ISI_CLIENT_KEY_MIDTRANS
+- ISI_API_KEY_RAJAONGKIR
+- ISI_ID_LOKASI_TOKO
 
 ID lokasi toko didapat dari pencarian lokasi RajaOngkir.
 Cari nama kecamatan toko melalui fitur pencarian lokasi di aplikasi
